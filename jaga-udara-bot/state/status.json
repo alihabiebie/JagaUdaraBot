@@ -1,8 +1,8 @@
 {
   "kalteng": {
-    "waktu": "2026-11-29T08:01:59.863477+00:00",
+    "waktu": "2026-11-29T11:01:59.914332+00:00",
     "tingkat": 1,
-    "titik_prov_24j": 0,
+    "titik_prov_24j": 1,
     "kota": {
       "Kuala Kapuas": 1,
       "Palangka Raya": 0,
@@ -12,10 +12,10 @@
       "Muara Teweh": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-29 15.00"
+    "slot": "2026-11-29 18.00"
   },
   "kalbar": {
-    "waktu": "2026-11-29T08:01:59.863477+00:00",
+    "waktu": "2026-11-29T11:01:59.914332+00:00",
     "tingkat": 0,
     "titik_prov_24j": 0,
     "kota": {
@@ -26,10 +26,10 @@
       "Putussibau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-29 15.00"
+    "slot": "2026-11-29 18.00"
   },
   "kalsel": {
-    "waktu": "2026-11-29T08:01:59.863477+00:00",
+    "waktu": "2026-11-29T11:01:59.914332+00:00",
     "tingkat": 1,
     "titik_prov_24j": 20,
     "kota": {
@@ -40,26 +40,26 @@
       "Kotabaru": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-29 15.00"
+    "slot": "2026-11-29 18.00"
   },
   "kaltim": {
-    "waktu": "2026-11-29T08:01:59.863477+00:00",
+    "waktu": "2026-11-29T11:01:59.914332+00:00",
     "tingkat": 1,
-    "titik_prov_24j": 27,
+    "titik_prov_24j": 83,
     "kota": {
       "Tanah Grogot": 1,
       "Sendawar": 1,
       "Samarinda": 0,
-      "Balikpapan": 0,
-      "Bontang": 0
+      "Bontang": 0,
+      "Balikpapan": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-29 15.00"
+    "slot": "2026-11-29 18.00"
   },
   "kaltara": {
-    "waktu": "2026-11-29T08:01:59.863477+00:00",
+    "waktu": "2026-11-29T11:01:59.914332+00:00",
     "tingkat": 0,
-    "titik_prov_24j": 0,
+    "titik_prov_24j": 3,
     "kota": {
       "Tanjung Selor": 0,
       "Tarakan": 0,
@@ -67,6 +67,6 @@
       "Malinau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-29 15.00"
+    "slot": "2026-11-29 18.00"
   }
 }
