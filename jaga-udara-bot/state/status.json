@@ -1,6 +1,6 @@
 {
   "kalteng": {
-    "waktu": "2026-11-29T23:02:08.930336+00:00",
+    "waktu": "2026-11-30T02:00:03.697738+00:00",
     "tingkat": 1,
     "titik_prov_24j": 4,
     "kota": {
@@ -12,24 +12,24 @@
       "Buntok": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-30 06.00"
+    "slot": "2026-11-30 09.00"
   },
   "kalbar": {
-    "waktu": "2026-11-29T23:02:08.930336+00:00",
-    "tingkat": 0,
+    "waktu": "2026-11-30T02:00:03.697738+00:00",
+    "tingkat": 1,
     "titik_prov_24j": 0,
     "kota": {
-      "Pontianak": 0,
+      "Pontianak": 1,
       "Singkawang": 0,
       "Ketapang": 0,
       "Sintang": 0,
       "Putussibau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-30 06.00"
+    "slot": "2026-11-30 09.00"
   },
   "kalsel": {
-    "waktu": "2026-11-29T23:02:08.930336+00:00",
+    "waktu": "2026-11-30T02:00:03.697738+00:00",
     "tingkat": 1,
     "titik_prov_24j": 3,
     "kota": {
@@ -40,10 +40,10 @@
       "Kotabaru": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-30 06.00"
+    "slot": "2026-11-30 09.00"
   },
   "kaltim": {
-    "waktu": "2026-11-29T23:02:08.930336+00:00",
+    "waktu": "2026-11-30T02:00:03.697738+00:00",
     "tingkat": 1,
     "titik_prov_24j": 86,
     "kota": {
@@ -54,10 +54,10 @@
       "Balikpapan": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-30 06.00"
+    "slot": "2026-11-30 09.00"
   },
   "kaltara": {
-    "waktu": "2026-11-29T23:02:08.930336+00:00",
+    "waktu": "2026-11-30T02:00:03.697738+00:00",
     "tingkat": 0,
     "titik_prov_24j": 3,
     "kota": {
@@ -67,6 +67,6 @@
       "Malinau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-11-30 06.00"
+    "slot": "2026-11-30 09.00"
   }
 }
