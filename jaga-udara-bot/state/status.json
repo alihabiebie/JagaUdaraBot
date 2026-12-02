@@ -1,8 +1,8 @@
 {
   "kalteng": {
-    "waktu": "2026-12-02T20:01:54.172262+00:00",
+    "waktu": "2026-12-02T23:01:51.579919+00:00",
     "tingkat": 0,
-    "titik_prov_24j": 20,
+    "titik_prov_24j": 21,
     "kota": {
       "Kuala Kapuas": 0,
       "Muara Teweh": 0,
@@ -12,24 +12,24 @@
       "Pangkalan Bun": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-03 03.00"
+    "slot": "2026-12-03 06.00"
   },
   "kalbar": {
-    "waktu": "2026-12-02T20:01:54.172262+00:00",
-    "tingkat": 0,
+    "waktu": "2026-12-02T23:01:51.579919+00:00",
+    "tingkat": 1,
     "titik_prov_24j": 5,
     "kota": {
-      "Pontianak": 0,
+      "Pontianak": 1,
       "Singkawang": 0,
       "Ketapang": 0,
       "Sintang": 0,
       "Putussibau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-03 03.00"
+    "slot": "2026-12-03 06.00"
   },
   "kalsel": {
-    "waktu": "2026-12-02T20:01:54.172262+00:00",
+    "waktu": "2026-12-02T23:01:51.579919+00:00",
     "tingkat": 1,
     "titik_prov_24j": 12,
     "kota": {
@@ -40,10 +40,10 @@
       "Banjarmasin": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-03 03.00"
+    "slot": "2026-12-03 06.00"
   },
   "kaltim": {
-    "waktu": "2026-12-02T20:01:54.172262+00:00",
+    "waktu": "2026-12-02T23:01:51.579919+00:00",
     "tingkat": 1,
     "titik_prov_24j": 126,
     "kota": {
@@ -54,10 +54,10 @@
       "Balikpapan": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-03 03.00"
+    "slot": "2026-12-03 06.00"
   },
   "kaltara": {
-    "waktu": "2026-12-02T20:01:54.172262+00:00",
+    "waktu": "2026-12-02T23:01:51.579919+00:00",
     "tingkat": 1,
     "titik_prov_24j": 14,
     "kota": {
@@ -67,6 +67,6 @@
       "Nunukan": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-03 03.00"
+    "slot": "2026-12-03 06.00"
   }
 }
