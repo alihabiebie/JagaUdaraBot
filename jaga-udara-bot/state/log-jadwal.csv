@@ -598,3 +598,4 @@ mulai_wib,pemicu,slot_wib,terlambat_menit,mode,pesan_terkirim
 2026-12-03 00.01,eksternal,2026-12-03 00.00,1,cek,0
 2026-12-03 03.01,eksternal,2026-12-03 03.00,1,cek,0
 2026-12-03 06.01,eksternal,2026-12-03 06.00,1,harian,10
+2026-12-03 07.40,jadwal,2026-12-03 06.00,100,"harian (dilewati, slot sudah dikirim)",0
