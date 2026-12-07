@@ -1,21 +1,21 @@
 {
   "kalteng": {
-    "waktu": "2026-12-07T17:01:58.092590+00:00",
+    "waktu": "2026-12-07T20:02:05.790479+00:00",
     "tingkat": 0,
-    "titik_prov_24j": 16,
+    "titik_prov_24j": 9,
     "kota": {
       "Kuala Kapuas": 0,
-      "Pangkalan Bun": 0,
       "Muara Teweh": 0,
       "Palangka Raya": 0,
       "Sampit": 0,
+      "Pangkalan Bun": 0,
       "Buntok": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-08 00.00"
+    "slot": "2026-12-08 03.00"
   },
   "kalbar": {
-    "waktu": "2026-12-07T17:01:58.092590+00:00",
+    "waktu": "2026-12-07T20:02:05.790479+00:00",
     "tingkat": 1,
     "titik_prov_24j": 27,
     "kota": {
@@ -26,40 +26,40 @@
       "Putussibau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-08 00.00"
+    "slot": "2026-12-08 03.00"
   },
   "kalsel": {
-    "waktu": "2026-12-07T17:01:58.092590+00:00",
+    "waktu": "2026-12-07T20:02:05.790479+00:00",
     "tingkat": 1,
-    "titik_prov_24j": 48,
+    "titik_prov_24j": 35,
     "kota": {
       "Barabai": 1,
-      "Tanjung": 0,
       "Banjarmasin": 0,
-      "Banjarbaru": 0,
-      "Kotabaru": 0
+      "Tanjung": 0,
+      "Kotabaru": 0,
+      "Banjarbaru": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-08 00.00"
+    "slot": "2026-12-08 03.00"
   },
   "kaltim": {
-    "waktu": "2026-12-07T17:01:58.092590+00:00",
+    "waktu": "2026-12-07T20:02:05.790479+00:00",
     "tingkat": 1,
-    "titik_prov_24j": 77,
+    "titik_prov_24j": 71,
     "kota": {
       "Bontang": 1,
-      "Tanah Grogot": 0,
+      "Tanah Grogot": 1,
       "Samarinda": 0,
-      "Balikpapan": 0,
-      "Sendawar": 0
+      "Sendawar": 0,
+      "Balikpapan": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-08 00.00"
+    "slot": "2026-12-08 03.00"
   },
   "kaltara": {
-    "waktu": "2026-12-07T17:01:58.092590+00:00",
+    "waktu": "2026-12-07T20:02:05.790479+00:00",
     "tingkat": 0,
-    "titik_prov_24j": 1,
+    "titik_prov_24j": 2,
     "kota": {
       "Tanjung Selor": 0,
       "Tarakan": 0,
@@ -67,6 +67,6 @@
       "Malinau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-08 00.00"
+    "slot": "2026-12-08 03.00"
   }
 }
