@@ -1,0 +1,23 @@
+🟡 *Kabar asap Kalimantan Timur*
+Selasa, 15 Des 2026, 15.02 WIB
+
+Status provinsi: *WASPADA*
+Titik panas 24 jam terakhir: 104 (turun dari 151)
+Angin membawa asap ke arah barat daya (±10 km/jam), menuju Samarinda.
+
+*Per kota (titik panas dalam 50 km):*
+🟡 *Bontang*: WASPADA
+   titik panas 22 (turun dari 32); prakiraan asap baik, terpekat besok 05.00
+🟡 *Samarinda*: WASPADA
+   titik panas 17 (kemarin 20); prakiraan asap baik, terpekat hari ini 18.00
+🟡 *Sendawar*: WASPADA
+   titik panas 15 (kemarin 21); prakiraan asap baik, terpekat hari ini 19.00
+🟡 *Tanah Grogot*: WASPADA
+   titik panas 8 (kemarin 6); prakiraan asap sedang, terpekat besok 02.00
+🔵 *Balikpapan*: AMAN
+   titik panas 1 (turun dari 4); prakiraan asap baik, terpekat hari ini 19.00
+
+*Yang perlu dilakukan:*
+Bayi, anak, lansia, ibu hamil, dan penderita asma atau sakit jantung: kurangi kegiatan lama di luar. Siapkan masker N95 atau KN95.
+
+_Titik panas = panas tinggi yang terdeteksi satelit NASA, belum tentu kebakaran; api bisa terlewat kalau tertutup awan atau asap tebal. Prakiraan asap dari model CAMS dan bisa lebih rendah dari kenyataan saat kebakaran gambut. Inisiatif warga Jaga Udara, bukan kanal resmi pemerintah._
