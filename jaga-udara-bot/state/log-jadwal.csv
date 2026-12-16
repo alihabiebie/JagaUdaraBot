@@ -728,3 +728,4 @@ mulai_wib,pemicu,slot_wib,terlambat_menit,mode,pesan_terkirim
 2026-12-16 09.02,eksternal,2026-12-16 09.00,2,harian,10
 2026-12-16 12.02,eksternal,2026-12-16 12.00,2,harian,10
 2026-12-16 15.02,eksternal,2026-12-16 15.00,2,harian,10
+2026-12-16 15.06,jadwal,2026-12-16 15.00,6,"harian (dilewati, slot sudah dikirim)",0
