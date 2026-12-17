@@ -735,3 +735,4 @@ mulai_wib,pemicu,slot_wib,terlambat_menit,mode,pesan_terkirim
 2026-12-17 02.00,jadwal,2026-12-17 00.00,120,"cek (dilewati, slot sudah dikirim)",0
 2026-12-17 03.02,eksternal,2026-12-17 03.00,2,cek,0
 2026-12-17 06.02,eksternal,2026-12-17 06.00,2,harian,10
+2026-12-17 08.27,jadwal,2026-12-17 06.00,147,"harian (dilewati, slot sudah dikirim)",0
