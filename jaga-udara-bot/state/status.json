@@ -1,6 +1,6 @@
 {
   "kalteng": {
-    "waktu": "2026-12-26T08:02:18.006177+00:00",
+    "waktu": "2026-12-26T11:02:31.975029+00:00",
     "tingkat": 0,
     "titik_prov_24j": 6,
     "kota": {
@@ -12,12 +12,12 @@
       "Kuala Kapuas": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-26 15.00"
+    "slot": "2026-12-26 18.00"
   },
   "kalbar": {
-    "waktu": "2026-12-26T08:02:18.006177+00:00",
+    "waktu": "2026-12-26T11:02:31.975029+00:00",
     "tingkat": 0,
-    "titik_prov_24j": 0,
+    "titik_prov_24j": 1,
     "kota": {
       "Pontianak": 0,
       "Singkawang": 0,
@@ -26,24 +26,24 @@
       "Putussibau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-26 15.00"
+    "slot": "2026-12-26 18.00"
   },
   "kalsel": {
-    "waktu": "2026-12-26T08:02:18.006177+00:00",
-    "tingkat": 1,
+    "waktu": "2026-12-26T11:02:31.975029+00:00",
+    "tingkat": 0,
     "titik_prov_24j": 2,
     "kota": {
-      "Barabai": 1,
+      "Barabai": 0,
       "Tanjung": 0,
       "Banjarmasin": 0,
       "Banjarbaru": 0,
       "Kotabaru": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-26 15.00"
+    "slot": "2026-12-26 18.00"
   },
   "kaltim": {
-    "waktu": "2026-12-26T08:02:18.006177+00:00",
+    "waktu": "2026-12-26T11:02:31.975029+00:00",
     "tingkat": 0,
     "titik_prov_24j": 64,
     "kota": {
@@ -54,10 +54,10 @@
       "Bontang": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-26 15.00"
+    "slot": "2026-12-26 18.00"
   },
   "kaltara": {
-    "waktu": "2026-12-26T08:02:18.006177+00:00",
+    "waktu": "2026-12-26T11:02:31.975029+00:00",
     "tingkat": 0,
     "titik_prov_24j": 5,
     "kota": {
@@ -67,6 +67,6 @@
       "Tarakan": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2026-12-26 15.00"
+    "slot": "2026-12-26 18.00"
   }
 }
