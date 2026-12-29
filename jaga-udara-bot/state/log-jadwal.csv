@@ -880,3 +880,4 @@ mulai_wib,pemicu,slot_wib,terlambat_menit,mode,pesan_terkirim
 2026-12-29 21.02,eksternal,2026-12-29 21.00,2,harian,10
 2026-12-30 00.02,eksternal,2026-12-30 00.00,2,cek,0
 2026-12-30 03.02,eksternal,2026-12-30 03.00,2,cek,0
+2026-12-30 04.19,jadwal,2026-12-30 03.00,79,"cek (dilewati, slot sudah dikirim)",0
