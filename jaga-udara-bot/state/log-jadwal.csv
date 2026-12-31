@@ -903,3 +903,4 @@ mulai_wib,pemicu,slot_wib,terlambat_menit,mode,pesan_terkirim
 2027-01-01 00.01,eksternal,2027-01-01 00.00,1,cek,0
 2027-01-01 03.01,eksternal,2027-01-01 03.00,1,cek,0
 2027-01-01 03.57,jadwal,2027-01-01 03.00,57,"cek (dilewati, slot sudah dikirim)",0
+2027-01-01 06.02,eksternal,2027-01-01 06.00,2,harian,10
