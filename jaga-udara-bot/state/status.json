@@ -1,6 +1,6 @@
 {
   "kalteng": {
-    "waktu": "2027-01-01T11:02:08.922320+00:00",
+    "waktu": "2027-01-01T14:01:51.039568+00:00",
     "tingkat": 0,
     "titik_prov_24j": 1,
     "kota": {
@@ -12,10 +12,10 @@
       "Muara Teweh": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2027-01-01 18.00"
+    "slot": "2027-01-01 21.00"
   },
   "kalbar": {
-    "waktu": "2027-01-01T11:02:08.922320+00:00",
+    "waktu": "2027-01-01T14:01:51.039568+00:00",
     "tingkat": 0,
     "titik_prov_24j": 0,
     "kota": {
@@ -26,10 +26,10 @@
       "Putussibau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2027-01-01 18.00"
+    "slot": "2027-01-01 21.00"
   },
   "kalsel": {
-    "waktu": "2027-01-01T11:02:08.922320+00:00",
+    "waktu": "2027-01-01T14:01:51.039568+00:00",
     "tingkat": 1,
     "titik_prov_24j": 0,
     "kota": {
@@ -40,12 +40,12 @@
       "Kotabaru": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2027-01-01 18.00"
+    "slot": "2027-01-01 21.00"
   },
   "kaltim": {
-    "waktu": "2027-01-01T11:02:08.922320+00:00",
+    "waktu": "2027-01-01T14:01:51.039568+00:00",
     "tingkat": 0,
-    "titik_prov_24j": 1,
+    "titik_prov_24j": 2,
     "kota": {
       "Tanah Grogot": 0,
       "Samarinda": 0,
@@ -54,19 +54,19 @@
       "Sendawar": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2027-01-01 18.00"
+    "slot": "2027-01-01 21.00"
   },
   "kaltara": {
-    "waktu": "2027-01-01T11:02:08.922320+00:00",
+    "waktu": "2027-01-01T14:01:51.039568+00:00",
     "tingkat": 0,
-    "titik_prov_24j": 0,
+    "titik_prov_24j": 1,
     "kota": {
+      "Nunukan": 0,
       "Tanjung Selor": 0,
       "Tarakan": 0,
-      "Nunukan": 0,
       "Malinau": 0
     },
     "panduan_sha": "3ad27ae0ba08fb49ffea293c77a20a9c3f1b3a71cf930ec93c9be9b687e8f44f",
-    "slot": "2027-01-01 18.00"
+    "slot": "2027-01-01 21.00"
   }
 }
