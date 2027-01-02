@@ -919,3 +919,4 @@ mulai_wib,pemicu,slot_wib,terlambat_menit,mode,pesan_terkirim
 2027-01-02 10.32,jadwal,2027-01-02 09.00,92,"harian (dilewati, slot sudah dikirim)",0
 2027-01-02 12.02,eksternal,2027-01-02 12.00,2,harian,10
 2027-01-02 15.02,eksternal,2027-01-02 15.00,2,harian,10
+2027-01-02 18.01,eksternal,2027-01-02 18.00,1,harian,10
